@@ -1,0 +1,9 @@
+{
+  "port": 5000,
+  "device_key": "4240de6434bc5b6a92aedc3b4d2b098797aabeb7",
+  "firebase_url": "https://water-quality-dc83f-default-rtdb.firebaseio.com",
+  "firebase_key_file": "firebase_key.json",
+  "telegram_bot_token": "9187398551:AAEnEVqsT8ZSQGUgsdNhbD-UmRmaCEBkXzM",
+  "telegram_chat_id": "5894540112",
+  "live_alert_cooldown_seconds": 120
+}

@@ -1,0 +1,624 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-18T16:09:41.167Z",
+  "generatedAtEpochMs": 1797610181167,
+  "generator": {
+    "name": "Code Janitor",
+    "feature": "workspace-memory"
+  },
+  "handoffGuidance": [
+    "Read graphify-out/GRAPH_REPORT.md first for architecture and dependency questions.",
+    "Use workspace.json for machine-readable repo context before scanning broad parts of the repository.",
+    "Use graphify-out/WORKSPACE_MEMORY.md and workspacememory.md for human-readable handoff notes, recent changes, and Git-aware status."
+  ],
+  "workspace": {
+    "name": "River Water Quality",
+    "root": "d:\\Engineering Projects\\River Water Quality",
+    "activeFile": ".gitignore",
+    "refreshReason": "tracked-change",
+    "outputFiles": {
+      "markdown": "graphify-out/WORKSPACE_MEMORY.md",
+      "markdownMirror": "workspacememory.md",
+      "structuredManifest": "workspace.json"
+    },
+    "suggestedStartingPoints": [
+      ".gitignore",
+      "config.json",
+      "RiverWaterQuality/RiverWaterQuality.ino",
+      "README.md",
+      "firebase_key.json"
+    ],
+    "stats": {
+      "totalFiles": 10,
+      "topLevelAreas": [
+        {
+          "name": "[root]",
+          "count": 9
+        },
+        {
+          "name": "RiverWaterQuality",
+          "count": 1
+        }
+      ],
+      "primaryFileTypes": [
+        {
+          "name": ".json",
+          "count": 3
+        },
+        {
+          "name": ".md",
+          "count": 2
+        },
+        {
+          "name": ".ino",
+          "count": 1
+        },
+        {
+          "name": ".py",
+          "count": 1
+        },
+        {
+          "name": ".sqlite3",
+          "count": 1
+        },
+        {
+          "name": ".txt",
+          "count": 1
+        },
+        {
+          "name": "[no extension]",
+          "count": 1
+        }
+      ],
+      "keyFiles": [
+        ".gitignore",
+        "README.md"
+      ],
+      "fileInventory": [
+        {
+          "path": ".gitignore",
+          "topLevelArea": "[root]",
+          "extension": "[no extension]",
+          "isKeyFile": true
+        },
+        {
+          "path": "app.py",
+          "topLevelArea": "[root]",
+          "extension": ".py",
+          "isKeyFile": false
+        },
+        {
+          "path": "config.json",
+          "topLevelArea": "[root]",
+          "extension": ".json",
+          "isKeyFile": false
+        },
+        {
+          "path": "firebase_key.json",
+          "topLevelArea": "[root]",
+          "extension": ".json",
+          "isKeyFile": false
+        },
+        {
+          "path": "README.md",
+          "topLevelArea": "[root]",
+          "extension": ".md",
+          "isKeyFile": true
+        },
+        {
+          "path": "requirements.txt",
+          "topLevelArea": "[root]",
+          "extension": ".txt",
+          "isKeyFile": false
+        },
+        {
+          "path": "river_readings.sqlite3",
+          "topLevelArea": "[root]",
+          "extension": ".sqlite3",
+          "isKeyFile": false
+        },
+        {
+          "path": "RiverWaterQuality/RiverWaterQuality.ino",
+          "topLevelArea": "RiverWaterQuality",
+          "extension": ".ino",
+          "isKeyFile": false
+        },
+        {
+          "path": "workspace.json",
+          "topLevelArea": "[root]",
+          "extension": ".json",
+          "isKeyFile": false
+        },
+        {
+          "path": "workspacememory.md",
+          "topLevelArea": "[root]",
+          "extension": ".md",
+          "isKeyFile": false
+        }
+      ]
+    }
+  },
+  "package": {
+    "available": false,
+    "error": "package.json was not found."
+  },
+  "currentStack": {
+    "lastActivityAt": "2026-12-18T16:09:37.953Z",
+    "trackedChangeCount": 13,
+    "trackedFileSnapshotCount": 5,
+    "changeTypeCounts": {
+      "save": 11,
+      "create": 0,
+      "delete": 0,
+      "rename": 2
+    }
+  },
+  "trackedSnapshots": [
+    {
+      "filePath": ".gitignore",
+      "updatedAt": 1797610177953,
+      "lineCount": 15,
+      "charCount": 148,
+      "hash": "9fc0b27dbcbf",
+      "preview": "# Firebase credentials / firebase_key.json / # Environment variables / .env / .env.* / !.env.example / # Python / venv/ / __pycache__/ / *.pyc / # Node / node_modules/"
+    },
+    {
+      "filePath": "README.md",
+      "updatedAt": 1797609978176,
+      "lineCount": 362,
+      "charCount": 16067,
+      "hash": "269756de5ec7",
+      "preview": "# RiverWatch – Smart River Water Quality Monitoring System / An IoT and machine-learning prototype for monitoring river water using an ESP32, a TDS sensor and a turbidity sensor. RiverWatch collects sensor readings, d..."
+    },
+    {
+      "filePath": "RiverWaterQuality/RiverWaterQuality.ino",
+      "updatedAt": 1797606115165,
+      "lineCount": 143,
+      "charCount": 5299,
+      "hash": "1d661d86c6b6",
+      "preview": "#include <Arduino.h> / #include <WiFi.h> / #include <HTTPClient.h> / #include <esp_system.h> / #include <math.h> / // EDIT WIFI, PASSWORD AND SERVER URL. DEVICE_KEY IS ALREADY MATCHED TO config.json. / const char* WIF..."
+    },
+    {
+      "filePath": "config.json",
+      "updatedAt": 1797602133230,
+      "lineCount": 10,
+      "charCount": 348,
+      "hash": "6ec57819091a",
+      "preview": "{ / \"port\": 5000, / \"device_key\": \"4240de6434bc5b6a92aedc3b4d2b098797aabeb7\", / \"firebase_url\": \"https://water-quality-dc83f-default-rtdb.firebaseio.com\", / \"firebase_key_file\": \"firebase_key.json\", / \"telegram_bot_to..."
+    },
+    {
+      "filePath": "firebase_key.json",
+      "updatedAt": 1797601610304.0781,
+      "lineCount": 14,
+      "charCount": 2397,
+      "hash": "6b476483268e",
+      "preview": "{ / \"type\": \"service_account\", / \"project_id\": \"water-quality-dc83f\", / \"private_key_id\": \"a675a42f33bdaf48d548033de4fc13ce39d62190\", / \"private_key\": \"-----BEGIN PRIVATE KEY-----\\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcw..."
+    }
+  ],
+  "recentChanges": [
+    {
+      "type": "save",
+      "path": ".gitignore",
+      "toPath": "",
+      "summary": "Line 1: replaced 7 lines with 15 lines.",
+      "recordedAt": "2026-12-18T16:09:37.953Z",
+      "recordedAtEpochMs": 1797610177953,
+      "before": {
+        "kind": "text",
+        "lineCount": 7,
+        "charCount": 82,
+        "hash": "2a3f24c6b3e9",
+        "preview": "config.json / # firebase_key.json / river_readings.sqlite3* / __pycache__/ / .venv/ / venv/",
+        "updatedAt": 1797610177953
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 15,
+        "charCount": 148,
+        "hash": "9fc0b27dbcbf",
+        "preview": "# Firebase credentials / firebase_key.json / # Environment variables / .env / .env.* / !.env.example / # Python / venv/ / __pycache__/ / *.pyc / # Node / node_modules/",
+        "updatedAt": 1797610177953
+      },
+      "diff": {
+        "lineStart": 1,
+        "removedLines": 7,
+        "addedLines": 15,
+        "summary": "Line 1: replaced 7 lines with 15 lines.",
+        "beforeFragment": "config.json / # firebase_key.json / river_readings.sqlite3* / __pycache__/ / .venv/ / venv/",
+        "afterFragment": "# Firebase credentials / firebase_key.json / # Environment variables / .env / .env.* / !.env.example / # Python / venv/ / __pycache__/ / *.pyc / # Node / node_modules/"
+      }
+    },
+    {
+      "type": "save",
+      "path": "README.md",
+      "toPath": "",
+      "summary": "Line 1: replaced 156 lines with 361 lines.",
+      "recordedAt": "2026-12-18T16:06:18.176Z",
+      "recordedAtEpochMs": 1797609978176,
+      "before": {
+        "kind": "text",
+        "lineCount": 157,
+        "charCount": 6889,
+        "hash": "4161e6648e6b",
+        "preview": "RIVER WATER QUALITY — SIMPLE VERSION / ==================================== / You only need app.py, config.json, requirements.txt, this guide and the / RiverWaterQuality/RiverWaterQuality.ino sketch. The dashboard and...",
+        "updatedAt": 1797609978175
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 362,
+        "charCount": 16067,
+        "hash": "269756de5ec7",
+        "preview": "# RiverWatch – Smart River Water Quality Monitoring System / An IoT and machine-learning prototype for monitoring river water using an ESP32, a TDS sensor and a turbidity sensor. RiverWatch collects sensor readings, d...",
+        "updatedAt": 1797609978176
+      },
+      "diff": {
+        "lineStart": 1,
+        "removedLines": 156,
+        "addedLines": 361,
+        "summary": "Line 1: replaced 156 lines with 361 lines.",
+        "beforeFragment": "RIVER WATER QUALITY — SIMPLE VERSION / ==================================== / You only need app.py, config.json, requirements.txt, this guide and the / RiverWaterQuality/RiverWa...",
+        "afterFragment": "# RiverWatch – Smart River Water Quality Monitoring System / An IoT and machine-learning prototype for monitoring river water using an ESP32, a TDS sensor and a turbidity sensor..."
+      }
+    },
+    {
+      "type": "rename",
+      "path": "README.txt",
+      "toPath": "README.md",
+      "summary": "Renamed file.",
+      "recordedAt": "2026-12-18T15:27:06.660Z",
+      "recordedAtEpochMs": 1797607626660,
+      "before": null,
+      "after": {
+        "kind": "text",
+        "lineCount": 157,
+        "charCount": 6889,
+        "hash": "4161e6648e6b",
+        "preview": "RIVER WATER QUALITY — SIMPLE VERSION / ==================================== / You only need app.py, config.json, requirements.txt, this guide and the / RiverWaterQuality/RiverWaterQuality.ino sketch. The dashboard and...",
+        "updatedAt": 1797601479039.0574,
+        "extension": ".md",
+        "sizeBytes": 6891
+      },
+      "diff": null
+    },
+    {
+      "type": "save",
+      "path": ".gitignore",
+      "toPath": "",
+      "summary": "",
+      "recordedAt": "2026-12-18T15:26:45.745Z",
+      "recordedAtEpochMs": 1797607605745,
+      "before": null,
+      "after": null,
+      "diff": null
+    },
+    {
+      "type": "save",
+      "path": "RiverWaterQuality/RiverWaterQuality.ino",
+      "toPath": "",
+      "summary": "Line 10: replaced 1 line with 1 line.",
+      "recordedAt": "2026-12-18T15:01:55.165Z",
+      "recordedAtEpochMs": 1797606115165,
+      "before": {
+        "kind": "text",
+        "lineCount": 143,
+        "charCount": 5295,
+        "hash": "a3ca7ae05a2e",
+        "preview": "#include <Arduino.h> / #include <WiFi.h> / #include <HTTPClient.h> / #include <esp_system.h> / #include <math.h> / // EDIT WIFI, PASSWORD AND SERVER URL. DEVICE_KEY IS ALREADY MATCHED TO config.json. / const char* WIF...",
+        "updatedAt": 1797606115165
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 143,
+        "charCount": 5299,
+        "hash": "1d661d86c6b6",
+        "preview": "#include <Arduino.h> / #include <WiFi.h> / #include <HTTPClient.h> / #include <esp_system.h> / #include <math.h> / // EDIT WIFI, PASSWORD AND SERVER URL. DEVICE_KEY IS ALREADY MATCHED TO config.json. / const char* WIF...",
+        "updatedAt": 1797606115165
+      },
+      "diff": {
+        "lineStart": 10,
+        "removedLines": 1,
+        "addedLines": 1,
+        "summary": "Line 10: replaced 1 line with 1 line.",
+        "beforeFragment": "* SERVER_URL = \"http://10.176.26.1:",
+        "afterFragment": "*SERVER_URL = \"http://10.176.26.1:5000"
+      }
+    },
+    {
+      "type": "save",
+      "path": "RiverWaterQuality/RiverWaterQuality.ino",
+      "toPath": "",
+      "summary": "Line 10: inserted 1 line.",
+      "recordedAt": "2026-12-18T15:01:53.334Z",
+      "recordedAtEpochMs": 1797606113334,
+      "before": {
+        "kind": "text",
+        "lineCount": 143,
+        "charCount": 5294,
+        "hash": "c46c564484b9",
+        "preview": "#include <Arduino.h> / #include <WiFi.h> / #include <HTTPClient.h> / #include <esp_system.h> / #include <math.h> / // EDIT WIFI, PASSWORD AND SERVER URL. DEVICE_KEY IS ALREADY MATCHED TO config.json. / const char* WIF...",
+        "updatedAt": 1797606113334
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 143,
+        "charCount": 5295,
+        "hash": "a3ca7ae05a2e",
+        "preview": "#include <Arduino.h> / #include <WiFi.h> / #include <HTTPClient.h> / #include <esp_system.h> / #include <math.h> / // EDIT WIFI, PASSWORD AND SERVER URL. DEVICE_KEY IS ALREADY MATCHED TO config.json. / const char* WIF...",
+        "updatedAt": 1797606113334
+      },
+      "diff": {
+        "lineStart": 10,
+        "removedLines": 0,
+        "addedLines": 1,
+        "summary": "Line 10: inserted 1 line.",
+        "beforeFragment": "",
+        "afterFragment": ":"
+      }
+    },
+    {
+      "type": "save",
+      "path": "config.json",
+      "toPath": "",
+      "summary": "Line 3: replaced 1 line with 1 line.",
+      "recordedAt": "2026-12-18T13:55:33.230Z",
+      "recordedAtEpochMs": 1797602133230,
+      "before": {
+        "kind": "text",
+        "lineCount": 10,
+        "charCount": 348,
+        "hash": "c11ad1cf4064",
+        "preview": "{ / \"port\": 5000, / \"device_key\": \"71adb97e5d42a9be0bedde79420c2b56ee3b151c\", / \"firebase_url\": \"https://water-quality-dc83f-default-rtdb.firebaseio.com\", / \"firebase_key_file\": \"firebase_key.json\", / \"telegram_bot_to...",
+        "updatedAt": 1797602133230
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 10,
+        "charCount": 348,
+        "hash": "6ec57819091a",
+        "preview": "{ / \"port\": 5000, / \"device_key\": \"4240de6434bc5b6a92aedc3b4d2b098797aabeb7\", / \"firebase_url\": \"https://water-quality-dc83f-default-rtdb.firebaseio.com\", / \"firebase_key_file\": \"firebase_key.json\", / \"telegram_bot_to...",
+        "updatedAt": 1797602133230
+      },
+      "diff": {
+        "lineStart": 3,
+        "removedLines": 1,
+        "addedLines": 1,
+        "summary": "Line 3: replaced 1 line with 1 line.",
+        "beforeFragment": "71adb97e5d42a9be0bedde79420c2b56ee3b151c",
+        "afterFragment": "4240de6434bc5b6a92aedc3b4d2b098797aabeb7"
+      }
+    },
+    {
+      "type": "save",
+      "path": "RiverWaterQuality/RiverWaterQuality.ino",
+      "toPath": "",
+      "summary": "Line 11: replaced 1 line with 1 line.",
+      "recordedAt": "2026-12-18T13:55:24.677Z",
+      "recordedAtEpochMs": 1797602124677,
+      "before": {
+        "kind": "text",
+        "lineCount": 143,
+        "charCount": 5301,
+        "hash": "d17b8f00e518",
+        "preview": "#include <Arduino.h> / #include <WiFi.h> / #include <HTTPClient.h> / #include <esp_system.h> / #include <math.h> / // EDIT WIFI, PASSWORD AND SERVER URL. DEVICE_KEY IS ALREADY MATCHED TO config.json. / const char* WIF...",
+        "updatedAt": 1797602124677
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 143,
+        "charCount": 5301,
+        "hash": "7c7652e01c60",
+        "preview": "#include <Arduino.h> / #include <WiFi.h> / #include <HTTPClient.h> / #include <esp_system.h> / #include <math.h> / // EDIT WIFI, PASSWORD AND SERVER URL. DEVICE_KEY IS ALREADY MATCHED TO config.json. / const char* WIF...",
+        "updatedAt": 1797602124677
+      },
+      "diff": {
+        "lineStart": 11,
+        "removedLines": 1,
+        "addedLines": 1,
+        "summary": "Line 11: replaced 1 line with 1 line.",
+        "beforeFragment": "* DEVICE_KEY = \"71adb97e5d42a9be0bedde79420c2b56ee3b151c",
+        "afterFragment": "*DEVICE_KEY = \"4240de6434bc5b6a92aedc3b4d2b098797aabeb7"
+      }
+    },
+    {
+      "type": "save",
+      "path": "config.json",
+      "toPath": "",
+      "summary": "Line 4: removed 1 line.",
+      "recordedAt": "2026-12-18T13:49:01.218Z",
+      "recordedAtEpochMs": 1797601741218,
+      "before": {
+        "kind": "text",
+        "lineCount": 10,
+        "charCount": 349,
+        "hash": "65e38fc7956b",
+        "preview": "{ / \"port\": 5000, / \"device_key\": \"71adb97e5d42a9be0bedde79420c2b56ee3b151c\", / \"firebase_url\": \"https://water-quality-dc83f-default-rtdb.firebaseio.com/\", / \"firebase_key_file\": \"firebase_key.json\", / \"telegram_bot_t...",
+        "updatedAt": 1797601741218
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 10,
+        "charCount": 348,
+        "hash": "c11ad1cf4064",
+        "preview": "{ / \"port\": 5000, / \"device_key\": \"71adb97e5d42a9be0bedde79420c2b56ee3b151c\", / \"firebase_url\": \"https://water-quality-dc83f-default-rtdb.firebaseio.com\", / \"firebase_key_file\": \"firebase_key.json\", / \"telegram_bot_to...",
+        "updatedAt": 1797601741218
+      },
+      "diff": {
+        "lineStart": 4,
+        "removedLines": 1,
+        "addedLines": 0,
+        "summary": "Line 4: removed 1 line.",
+        "beforeFragment": "/",
+        "afterFragment": ""
+      }
+    },
+    {
+      "type": "save",
+      "path": "config.json",
+      "toPath": "",
+      "summary": "Line 4: inserted 1 line.",
+      "recordedAt": "2026-12-18T13:49:00.069Z",
+      "recordedAtEpochMs": 1797601740069,
+      "before": {
+        "kind": "text",
+        "lineCount": 10,
+        "charCount": 293,
+        "hash": "487b110363f4",
+        "preview": "{ / \"port\": 5000, / \"device_key\": \"71adb97e5d42a9be0bedde79420c2b56ee3b151c\", / \"firebase_url\": \"\", / \"firebase_key_file\": \"firebase_key.json\", / \"telegram_bot_token\": \"9187398551:AAEnEVqsT8ZSQGUgsdNhbD-UmRmaCEBkXzM\",...",
+        "updatedAt": 1797601740069
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 10,
+        "charCount": 349,
+        "hash": "65e38fc7956b",
+        "preview": "{ / \"port\": 5000, / \"device_key\": \"71adb97e5d42a9be0bedde79420c2b56ee3b151c\", / \"firebase_url\": \"https://water-quality-dc83f-default-rtdb.firebaseio.com/\", / \"firebase_key_file\": \"firebase_key.json\", / \"telegram_bot_t...",
+        "updatedAt": 1797601740069
+      },
+      "diff": {
+        "lineStart": 4,
+        "removedLines": 0,
+        "addedLines": 1,
+        "summary": "Line 4: inserted 1 line.",
+        "beforeFragment": "",
+        "afterFragment": "https://water-quality-dc83f-default-rtdb.firebaseio.com/"
+      }
+    },
+    {
+      "type": "save",
+      "path": "config.json",
+      "toPath": "",
+      "summary": "Line 6: inserted 1 line.",
+      "recordedAt": "2026-12-18T13:48:47.565Z",
+      "recordedAtEpochMs": 1797601727565,
+      "before": {
+        "kind": "text",
+        "lineCount": 10,
+        "charCount": 247,
+        "hash": "88105497f628",
+        "preview": "{ / \"port\": 5000, / \"device_key\": \"71adb97e5d42a9be0bedde79420c2b56ee3b151c\", / \"firebase_url\": \"\", / \"firebase_key_file\": \"firebase_key.json\", / \"telegram_bot_token\": \"\", / \"telegram_chat_id\": \"5894540112\", / \"live_a...",
+        "updatedAt": 1797601727565
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 10,
+        "charCount": 293,
+        "hash": "487b110363f4",
+        "preview": "{ / \"port\": 5000, / \"device_key\": \"71adb97e5d42a9be0bedde79420c2b56ee3b151c\", / \"firebase_url\": \"\", / \"firebase_key_file\": \"firebase_key.json\", / \"telegram_bot_token\": \"9187398551:AAEnEVqsT8ZSQGUgsdNhbD-UmRmaCEBkXzM\",...",
+        "updatedAt": 1797601727565
+      },
+      "diff": {
+        "lineStart": 6,
+        "removedLines": 0,
+        "addedLines": 1,
+        "summary": "Line 6: inserted 1 line.",
+        "beforeFragment": "",
+        "afterFragment": "9187398551:AAEnEVqsT8ZSQGUgsdNhbD-UmRmaCEBkXzM"
+      }
+    },
+    {
+      "type": "save",
+      "path": "config.json",
+      "toPath": "",
+      "summary": "Line 7: inserted 1 line.",
+      "recordedAt": "2026-12-18T13:48:38.137Z",
+      "recordedAtEpochMs": 1797601718137,
+      "before": {
+        "kind": "text",
+        "lineCount": 10,
+        "charCount": 237,
+        "hash": "31f252a92199",
+        "preview": "{ / \"port\": 5000, / \"device_key\": \"71adb97e5d42a9be0bedde79420c2b56ee3b151c\", / \"firebase_url\": \"\", / \"firebase_key_file\": \"firebase_key.json\", / \"telegram_bot_token\": \"\", / \"telegram_chat_id\": \"\", / \"live_alert_coold...",
+        "updatedAt": 1797601718137
+      },
+      "after": {
+        "kind": "text",
+        "lineCount": 10,
+        "charCount": 247,
+        "hash": "88105497f628",
+        "preview": "{ / \"port\": 5000, / \"device_key\": \"71adb97e5d42a9be0bedde79420c2b56ee3b151c\", / \"firebase_url\": \"\", / \"firebase_key_file\": \"firebase_key.json\", / \"telegram_bot_token\": \"\", / \"telegram_chat_id\": \"5894540112\", / \"live_a...",
+        "updatedAt": 1797601718137
+      },
+      "diff": {
+        "lineStart": 7,
+        "removedLines": 0,
+        "addedLines": 1,
+        "summary": "Line 7: inserted 1 line.",
+        "beforeFragment": "",
+        "afterFragment": "5894540112"
+      }
+    },
+    {
+      "type": "rename",
+      "path": "water-quality-dc83f-firebase-adminsdk-fbsvc-a675a42f33.json",
+      "toPath": "firebase_key.json",
+      "summary": "Renamed file.",
+      "recordedAt": "2026-12-18T13:47:33.566Z",
+      "recordedAtEpochMs": 1797601653566,
+      "before": null,
+      "after": {
+        "kind": "text",
+        "lineCount": 14,
+        "charCount": 2397,
+        "hash": "6b476483268e",
+        "preview": "{ / \"type\": \"service_account\", / \"project_id\": \"water-quality-dc83f\", / \"private_key_id\": \"a675a42f33bdaf48d548033de4fc13ce39d62190\", / \"private_key\": \"-----BEGIN PRIVATE KEY-----\\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcw...",
+        "updatedAt": 1797601610304.0781,
+        "extension": ".json",
+        "sizeBytes": 2397
+      },
+      "diff": null
+    }
+  ],
+  "hotFiles": [
+    {
+      "filePath": "config.json",
+      "count": 5
+    },
+    {
+      "filePath": "RiverWaterQuality/RiverWaterQuality.ino",
+      "count": 3
+    },
+    {
+      "filePath": ".gitignore",
+      "count": 2
+    },
+    {
+      "filePath": "README.md",
+      "count": 2
+    },
+    {
+      "filePath": "firebase_key.json",
+      "count": 1
+    }
+  ],
+  "git": {
+    "available": true,
+    "branch": "main",
+    "headSummary": "2026-12-18 6cee126 first commit",
+    "statusSummary": "1 modified, 1 deleted, 2 untrackeds",
+    "changedFileCount": 4,
+    "statusLines": [
+      "M .gitignore",
+      "D  firebase_key.json",
+      "?? config.json",
+      "?? river_readings.sqlite3"
+    ],
+    "error": ""
+  },
+  "github": {
+    "available": false,
+    "summary": "GitHub API request failed with 409. Git Repository is empty."
+  },
+  "graphify": {
+    "reportAvailable": false,
+    "graphAvailable": false,
+    "reportPath": "",
+    "graphPath": "",
+    "highlights": ""
+  },
+  "projectPlanner": null,
+  "agentNotes": [
+    "For recent repo changes, check recentChanges, trackedSnapshots, hotFiles, and git.",
+    "For architecture questions, combine graphify highlights with the Graphify report.",
+    "For machine-readable repo context, prefer this workspace.json manifest before broad repo scans."
+  ]
+}

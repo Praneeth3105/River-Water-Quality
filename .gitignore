@@ -1,0 +1,15 @@
+# Firebase credentials
+firebase_key.json
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
