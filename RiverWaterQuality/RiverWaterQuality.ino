@@ -8,13 +8,13 @@
 // WIFI AND SERVER CONFIGURATION
 // ========================================
 
-const char* WIFI_SSID = "OnePlus Nord CE 2 Lite 5G";
-const char* WIFI_PASSWORD = "AKTM@2231";
+const char* WIFI_SSID = "";
+const char* WIFI_PASSWORD = "";
 
 const char* SERVER_URL =
     "http://10.176.26.1:5000/api/ingest";
 
-const char* DEVICE_KEY = "4240de6434bc5b6a92aedc3b4d2b098797aabeb7";
+const char* DEVICE_KEY = "";
 
 // ========================================
 // PIN CONFIGURATION
